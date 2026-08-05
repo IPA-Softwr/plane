@@ -182,18 +182,18 @@
       "description": "Configura acciones automatizadas para optimizar tu flujo de trabajo de gestión de proyectos y reducir tareas manuales.",
       "auto-archive": {
         "title": "Archivar automáticamente elementos de trabajo cerrados",
-        "description": "Plane archivará automáticamente los elementos de trabajo que hayan sido completados o cancelados.",
+        "description": "IPA Projects archivará automáticamente los elementos de trabajo que hayan sido completados o cancelados.",
         "duration": "Archivar automáticamente elementos de trabajo cerrados durante"
       },
       "auto-close": {
         "title": "Cerrar automáticamente elementos de trabajo",
-        "description": "Plane cerrará automáticamente los elementos de trabajo que no hayan sido completados o cancelados.",
+        "description": "IPA Projects cerrará automáticamente los elementos de trabajo que no hayan sido completados o cancelados.",
         "duration": "Cerrar automáticamente elementos de trabajo inactivos durante",
         "auto_close_status": "Estado de cierre automático"
       },
       "auto-remind": {
         "title": "Recordatorios automáticos",
-        "description": "Plane enviará recordatorios automáticos via correo electrónico y notificaciones en la aplicación para mantener a tu equipo en el camino de los plazos.",
+        "description": "IPA Projects enviará recordatorios automáticos via correo electrónico y notificaciones en la aplicación para mantener a tu equipo en el camino de los plazos.",
         "duration": "Enviar recordatorio antes"
       }
     },
@@ -324,10 +324,10 @@
     },
     "features": {
       "cycles": {
-        "title": "Ciclos",
-        "short_title": "Ciclos",
+        "title": "Sprints",
+        "short_title": "Sprints",
         "description": "Programa el trabajo en períodos flexibles que se adaptan al ritmo y al tempo únicos de este proyecto.",
-        "toggle_title": "Habilitar ciclos",
+        "toggle_title": "Habilitar sprints",
         "toggle_description": "Planifica el trabajo en períodos de tiempo enfocados."
       },
       "modules": {
@@ -371,7 +371,7 @@
         },
         "email": {
           "title": "Correo electrónico",
-          "description": "Recopila nuevos elementos de trabajo de cualquiera que envíe un correo a una dirección de Plane.",
+          "description": "Recopila nuevos elementos de trabajo de cualquiera que envíe un correo a una dirección de IPA Projects.",
           "fieldName": "ID de correo electrónico"
         },
         "form": {
@@ -440,83 +440,83 @@
     },
     "cycles": {
       "auto_schedule": {
-        "heading": "Programación automática de ciclos",
-        "description": "Mantén los ciclos en movimiento sin configuración manual.",
-        "tooltip": "Crea automáticamente nuevos ciclos basados en tu programación elegida.",
+        "heading": "Programación automática de sprints",
+        "description": "Mantén los sprints en movimiento sin configuración manual.",
+        "tooltip": "Crea automáticamente nuevos sprints basados en tu programación elegida.",
         "edit_button": "Editar",
         "form": {
           "cycle_title": {
-            "label": "Título del ciclo",
+            "label": "Título del sprint",
             "placeholder": "Título",
-            "tooltip": "El título se agregará con números para los ciclos subsiguientes. Por ejemplo: Diseño - 1/2/3",
+            "tooltip": "El título se agregará con números para los sprints subsiguientes. Por ejemplo: Diseño - 1/2/3",
             "validation": {
-              "required": "El título del ciclo es requerido",
+              "required": "El título del sprint es requerido",
               "max_length": "El título no debe exceder los 255 caracteres"
             }
           },
           "cycle_duration": {
-            "label": "Duración del ciclo",
+            "label": "Duración del sprint",
             "unit": "Semanas",
             "validation": {
-              "required": "La duración del ciclo es requerida",
-              "min": "La duración del ciclo debe ser al menos 1 semana",
-              "max": "La duración del ciclo no puede exceder 30 semanas",
-              "positive": "La duración del ciclo debe ser positiva"
+              "required": "La duración del sprint es requerida",
+              "min": "La duración del sprint debe ser al menos 1 semana",
+              "max": "La duración del sprint no puede exceder 30 semanas",
+              "positive": "La duración del sprint debe ser positiva"
             }
           },
           "cooldown_period": {
             "label": "Período de enfriamiento",
             "unit": "días",
-            "tooltip": "Pausa entre ciclos antes de que comience el siguiente.",
+            "tooltip": "Pausa entre sprints antes de que comience el siguiente.",
             "validation": {
               "required": "El período de enfriamiento es requerido",
               "negative": "El período de enfriamiento no puede ser negativo"
             }
           },
           "start_date": {
-            "label": "Día de inicio del ciclo",
+            "label": "Día de inicio del sprint",
             "validation": {
               "required": "La fecha de inicio es requerida",
               "past": "La fecha de inicio no puede estar en el pasado"
             }
           },
           "number_of_cycles": {
-            "label": "Número de ciclos futuros",
+            "label": "Número de sprints futuros",
             "validation": {
-              "required": "El número de ciclos es requerido",
-              "min": "Se requiere al menos 1 ciclo",
-              "max": "No se pueden programar más de 3 ciclos"
+              "required": "El número de sprints es requerido",
+              "min": "Se requiere al menos 1 sprint",
+              "max": "No se pueden programar más de 3 sprints"
             }
           },
           "auto_rollover": {
             "label": "Transferencia automática de elementos de trabajo",
-            "tooltip": "El día que se complete un ciclo, mover todos los elementos de trabajo sin terminar al siguiente ciclo."
+            "tooltip": "El día que se complete un sprint, mover todos los elementos de trabajo sin terminar al siguiente sprint."
           }
         },
         "toast": {
           "toggle": {
-            "loading_enable": "Habilitando programación automática de ciclos",
-            "loading_disable": "Deshabilitando programación automática de ciclos",
+            "loading_enable": "Habilitando programación automática de sprints",
+            "loading_disable": "Deshabilitando programación automática de sprints",
             "success": {
               "title": "¡Éxito!",
-              "message": "Programación automática de ciclos activada exitosamente."
+              "message": "Programación automática de sprints activada exitosamente."
             },
             "error": {
               "title": "¡Error!",
-              "message": "Error al activar la programación automática de ciclos."
+              "message": "Error al activar la programación automática de sprints."
             }
           },
           "save": {
-            "loading": "Guardando configuración de programación automática de ciclos",
+            "loading": "Guardando configuración de programación automática de sprints",
             "success": {
               "title": "¡Éxito!",
-              "message_create": "Configuración de programación automática de ciclos guardada exitosamente.",
-              "message_update": "Configuración de programación automática de ciclos actualizada exitosamente."
+              "message_create": "Configuración de programación automática de sprints guardada exitosamente.",
+              "message_update": "Configuración de programación automática de sprints actualizada exitosamente."
             },
             "error": {
               "title": "¡Error!",
-              "message_create": "Error al guardar la configuración de programación automática de ciclos.",
-              "message_update": "Error al actualizar la configuración de programación automática de ciclos."
+              "message_create": "Error al guardar la configuración de programación automática de sprints.",
+              "message_update": "Error al actualizar la configuración de programación automática de sprints."
             }
           }
         }

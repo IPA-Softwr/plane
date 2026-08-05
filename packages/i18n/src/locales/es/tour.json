@@ -24,24 +24,24 @@
     },
     "cycle": {
       "step_zero": {
-        "title": "Progresa con Ciclos",
-        "description": "Presiona Q para crear un Ciclo. Nómbralo y establece fechas—solo un ciclo por proyecto."
+        "title": "Progresa con Sprints",
+        "description": "Presiona Q para crear un Sprint. Nómbralo y establece fechas—solo un sprint por proyecto."
       },
       "step_one": {
-        "title": "Crear un nuevo ciclo",
-        "description": "Presiona Q para crear un Ciclo. Nómbralo y establece fechas—solo un ciclo por proyecto."
+        "title": "Crear un nuevo sprint",
+        "description": "Presiona Q para crear un Sprint. Nómbralo y establece fechas—solo un sprint por proyecto."
       },
       "step_two": {
         "title": "Haz clic en \"+\"",
-        "description": "Comienza haciendo clic en el botón \"+\". Agrega elementos de trabajo nuevos o existentes directamente desde la página de Ciclo."
+        "description": "Comienza haciendo clic en el botón \"+\". Agrega elementos de trabajo nuevos o existentes directamente desde la página de Sprint."
       },
       "step_three": {
-        "title": "Resumen del ciclo",
-        "description": "Rastrea el progreso del ciclo, la productividad del equipo y las prioridades—e investiga si algo se retrasa."
+        "title": "Resumen del sprint",
+        "description": "Rastrea el progreso del sprint, la productividad del equipo y las prioridades—e investiga si algo se retrasa."
       },
       "step_four": {
         "title": "Transferir elementos de trabajo",
-        "description": "Después de la fecha de vencimiento, un ciclo se completa automáticamente. Mueve el trabajo no terminado a otro ciclo."
+        "description": "Después de la fecha de vencimiento, un sprint se completa automáticamente. Mueve el trabajo no terminado a otro sprint."
       }
     },
     "module": {
@@ -69,7 +69,7 @@
     "page": {
       "step_zero": {
         "title": "Documenta con Páginas potenciadas por IA",
-        "description": "Las Páginas en Plane te permiten capturar, organizar y colaborar en información del proyecto—sin herramientas externas."
+        "description": "Las Páginas en IPA Projects te permiten capturar, organizar y colaborar en información del proyecto—sin herramientas externas."
       },
       "step_one": {
         "title": "Hacer página Pública o Privada",
@@ -95,7 +95,7 @@
     "intake": {
       "step_zero": {
         "title": "Optimiza solicitudes con recepción",
-        "description": "Una característica exclusiva de Plane que permite a los Invitados crear elementos de trabajo para errores, solicitudes o tickets."
+        "description": "Una característica exclusiva de IPA Projects que permite a los Invitados crear elementos de trabajo para errores, solicitudes o tickets."
       },
       "step_one": {
         "title": "Solicitudes de recepción abiertas/cerradas",
@@ -113,7 +113,7 @@
     "mcp_connectors": {
       "step_zero": {
         "title": "Deja de cambiar de pestañas. Conecta tu mundo.",
-        "description": "Vincula GitHub y Slack para rastrear PRs y resumir chats directamente en Plane AI."
+        "description": "Vincula GitHub y Slack para rastrear PRs y resumir chats directamente en IPA Projects AI."
       }
     },
     "navigation": {
@@ -154,7 +154,7 @@
   },
   "get_started": {
     "title": "¡Hola {name}, bienvenido a bordo!",
-    "description": "Aquí está todo lo que necesitas para comenzar tu viaje con Plane.",
+    "description": "Aquí está todo lo que necesitas para comenzar tu viaje con IPA Projects.",
     "checklist_section": {
       "title": "Comenzar",
       "description": "Comienza tu configuración y ve tus ideas cobrar vida más rápido.",
@@ -172,7 +172,7 @@
           "title": "Crear una página"
         },
         "item_5": {
-          "title": "Probar el chat de Plane AI"
+          "title": "Probar el chat de IPA Projects AI"
         },
         "item_6": {
           "title": "Vincular Integraciones"
@@ -188,8 +188,8 @@
       "more_integrations": "Explorar más integraciones"
     },
     "switch_to_plane_section": {
-      "title": "Descubre por qué los equipos cambian a Plane",
-      "description": "Compara Plane con las herramientas que usas hoy y ve la diferencia."
+      "title": "Descubre por qué los equipos cambian a IPA Projects",
+      "description": "Compara IPA Projects con las herramientas que usas hoy y ve la diferencia."
     }
   }
 }

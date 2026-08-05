@@ -13,7 +13,7 @@
         "assign_to_me": "Asignarme a mí",
         "unassign_from_me": "Desasignarme",
         "change_estimate": "Cambiar estimación",
-        "add_to_cycle": "Agregar al ciclo",
+        "add_to_cycle": "Agregar al sprint",
         "add_to_modules": "Agregar a módulos",
         "add_labels": "Agregar etiquetas",
         "subscribe": "Suscribirse a notificaciones",
@@ -30,13 +30,13 @@
         "copy_url_toast_error": "Ocurrió un error al copiar la URL del elemento de trabajo al portapapeles."
       },
       "cycle": {
-        "title": "Acciones del ciclo",
-        "indicator": "Ciclo",
+        "title": "Acciones del sprint",
+        "indicator": "Sprint",
         "add_to_favorites": "Agregar a favoritos",
         "remove_from_favorites": "Eliminar de favoritos",
         "copy_url": "Copiar URL",
-        "copy_url_toast_success": "URL del ciclo copiada al portapapeles.",
-        "copy_url_toast_error": "Ocurrió un error al copiar la URL del ciclo al portapapeles."
+        "copy_url_toast_success": "URL del sprint copiada al portapapeles.",
+        "copy_url_toast_error": "Ocurrió un error al copiar la URL del sprint al portapapeles."
       },
       "module": {
         "title": "Acciones del módulo",
@@ -69,7 +69,7 @@
       "create_work_item": "Nuevo elemento de trabajo",
       "create_page": "Nueva página",
       "create_view": "Nueva vista",
-      "create_cycle": "Nuevo ciclo",
+      "create_cycle": "Nuevo sprint",
       "create_module": "Nuevo módulo",
       "create_project": "Nuevo proyecto",
       "create_workspace": "Nuevo espacio de trabajo",
@@ -93,8 +93,8 @@
       "open_workspace_setting": "Abrir una configuración del espacio de trabajo",
       "nav_workspace_settings": "Ir a la configuración del espacio de trabajo",
       "nav_project_work_items": "Ir a elementos de trabajo",
-      "open_project_cycle": "Abrir un ciclo",
-      "nav_project_cycles": "Ir a ciclos",
+      "open_project_cycle": "Abrir un sprint",
+      "nav_project_cycles": "Ir a sprints",
       "open_project_module": "Abrir un módulo",
       "nav_project_modules": "Ir a módulos",
       "open_project_view": "Abrir una vista de proyecto",
@@ -104,7 +104,7 @@
       "nav_project_archives": "Ir a archivos del proyecto",
       "open_project_setting": "Abrir una configuración del proyecto",
       "nav_project_settings": "Ir a la configuración del proyecto",
-      "nav_workspace_active_cycle": "Ir a todos los ciclos activos",
+      "nav_workspace_active_cycle": "Ir a todos los sprints activos",
       "nav_project_overview": "Ir al resumen del proyecto"
     },
     "account_actions": {
@@ -140,7 +140,7 @@
     },
     "help_actions": {
       "open_keyboard_shortcuts": "Abrir atajos de teclado",
-      "open_plane_documentation": "Abrir documentación de Plane",
+      "open_plane_documentation": "Abrir documentación de IPA Projects",
       "join_forum": "Únete a nuestro Foro",
       "report_bug": "Reportar un error",
       "chat_with_us": "Chatea con nosotros"
@@ -150,7 +150,7 @@
       "open_workspace": "Abrir un espacio de trabajo",
       "open_project": "Abrir un proyecto",
       "open_workspace_setting": "Abrir una configuración del espacio de trabajo",
-      "open_project_cycle": "Abrir un ciclo",
+      "open_project_cycle": "Abrir un sprint",
       "open_project_module": "Abrir un módulo",
       "open_project_view": "Abrir una vista de proyecto",
       "open_project_setting": "Abrir una configuración del proyecto",
@@ -158,7 +158,7 @@
       "update_work_item_priority": "Cambiar prioridad",
       "update_work_item_assignee": "Asignar a",
       "update_work_item_estimate": "Cambiar estimación",
-      "update_work_item_cycle": "Agregar al ciclo",
+      "update_work_item_cycle": "Agregar al sprint",
       "update_work_item_module": "Agregar a módulos",
       "update_work_item_labels": "Agregar etiquetas",
       "update_module_member": "Cambiar miembros",

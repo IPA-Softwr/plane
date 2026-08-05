@@ -7,26 +7,26 @@
     }
   },
   "project_cycles": {
-    "add_cycle": "Agregar ciclo",
+    "add_cycle": "Agregar sprint",
     "more_details": "Más detalles",
-    "cycle": "Ciclo",
-    "update_cycle": "Actualizar ciclo",
-    "create_cycle": "Crear ciclo",
-    "no_matching_cycles": "No hay ciclos coincidentes",
-    "remove_filters_to_see_all_cycles": "Elimina los filtros para ver todos los ciclos",
-    "remove_search_criteria_to_see_all_cycles": "Elimina los criterios de búsqueda para ver todos los ciclos",
-    "only_completed_cycles_can_be_archived": "Solo los ciclos completados pueden ser archivados",
+    "cycle": "Sprint",
+    "update_cycle": "Actualizar sprint",
+    "create_cycle": "Crear sprint",
+    "no_matching_cycles": "No hay sprints coincidentes",
+    "remove_filters_to_see_all_cycles": "Elimina los filtros para ver todos los sprints",
+    "remove_search_criteria_to_see_all_cycles": "Elimina los criterios de búsqueda para ver todos los sprints",
+    "only_completed_cycles_can_be_archived": "Solo los sprints completados pueden ser archivados",
     "start_date": "Fecha de inicio",
     "end_date": "Fecha de finalización",
     "in_your_timezone": "En tu zona horaria",
     "transfer_work_items": "Transferir {count} elementos de trabajo",
     "transfer": {
-      "no_cycles_available": "No hay otros ciclos disponibles para transferir elementos de trabajo."
+      "no_cycles_available": "No hay otros sprints disponibles para transferir elementos de trabajo."
     },
     "date_range": "Rango de fechas",
     "add_date": "Agregar fecha",
     "active_cycle": {
-      "label": "Ciclo activo",
+      "label": "Sprint activo",
       "progress": "Progreso",
       "chart": "Gráfico de avance",
       "priority_issue": "Elementos de trabajo prioritarios",
@@ -39,10 +39,10 @@
       "leading": "Adelantado"
     },
     "upcoming_cycle": {
-      "label": "Ciclo próximo"
+      "label": "Sprint próximo"
     },
     "completed_cycle": {
-      "label": "Ciclo completado"
+      "label": "Sprint completado"
     },
     "status": {
       "days_left": "Días restantes",
@@ -53,68 +53,68 @@
     },
     "action": {
       "restore": {
-        "title": "Restaurar ciclo",
+        "title": "Restaurar sprint",
         "success": {
-          "title": "Ciclo restaurado",
-          "description": "El ciclo ha sido restaurado."
+          "title": "Sprint restaurado",
+          "description": "El sprint ha sido restaurado."
         },
         "failed": {
-          "title": "Falló la restauración del ciclo",
-          "description": "No se pudo restaurar el ciclo. Por favor intenta de nuevo."
+          "title": "Falló la restauración del sprint",
+          "description": "No se pudo restaurar el sprint. Por favor intenta de nuevo."
         }
       },
       "favorite": {
-        "loading": "Agregando ciclo a favoritos",
+        "loading": "Agregando sprint a favoritos",
         "success": {
-          "description": "Ciclo agregado a favoritos.",
+          "description": "Sprint agregado a favoritos.",
           "title": "¡Éxito!"
         },
         "failed": {
-          "description": "No se pudo agregar el ciclo a favoritos. Por favor intenta de nuevo.",
+          "description": "No se pudo agregar el sprint a favoritos. Por favor intenta de nuevo.",
           "title": "¡Error!"
         }
       },
       "unfavorite": {
-        "loading": "Eliminando ciclo de favoritos",
+        "loading": "Eliminando sprint de favoritos",
         "success": {
-          "description": "Ciclo eliminado de favoritos.",
+          "description": "Sprint eliminado de favoritos.",
           "title": "¡Éxito!"
         },
         "failed": {
-          "description": "No se pudo eliminar el ciclo de favoritos. Por favor intenta de nuevo.",
+          "description": "No se pudo eliminar el sprint de favoritos. Por favor intenta de nuevo.",
           "title": "¡Error!"
         }
       },
       "update": {
-        "loading": "Actualizando ciclo",
+        "loading": "Actualizando sprint",
         "success": {
-          "description": "Ciclo actualizado exitosamente.",
+          "description": "Sprint actualizado exitosamente.",
           "title": "¡Éxito!"
         },
         "failed": {
-          "description": "Error al actualizar el ciclo. Por favor intenta de nuevo.",
+          "description": "Error al actualizar el sprint. Por favor intenta de nuevo.",
           "title": "¡Error!"
         },
         "error": {
-          "already_exists": "Ya tienes un ciclo en las fechas dadas, si quieres crear un ciclo en borrador, puedes hacerlo eliminando ambas fechas."
+          "already_exists": "Ya tienes un sprint en las fechas dadas, si quieres crear un sprint en borrador, puedes hacerlo eliminando ambas fechas."
         }
       }
     },
     "empty_state": {
       "general": {
-        "title": "Agrupa y delimita tu trabajo en Ciclos.",
+        "title": "Agrupa y delimita tu trabajo en Sprints.",
         "description": "Divide el trabajo en bloques de tiempo, trabaja hacia atrás desde la fecha límite de tu proyecto para establecer fechas, y haz un progreso tangible como equipo.",
         "primary_button": {
-          "text": "Establece tu primer ciclo",
+          "text": "Establece tu primer sprint",
           "comic": {
-            "title": "Los ciclos son bloques de tiempo repetitivos.",
-            "description": "Un sprint, una iteración, o cualquier otro término que uses para el seguimiento semanal o quincenal del trabajo es un ciclo."
+            "title": "Los sprints son bloques de tiempo repetitivos.",
+            "description": "Un sprint, una iteración, o cualquier otro término que uses para el seguimiento semanal o quincenal del trabajo es un sprint."
           }
         }
       },
       "no_issues": {
-        "title": "No hay elementos de trabajo agregados al ciclo",
-        "description": "Agrega o crea elementos de trabajo que desees delimitar y entregar dentro de este ciclo",
+        "title": "No hay elementos de trabajo agregados al sprint",
+        "description": "Agrega o crea elementos de trabajo que desees delimitar y entregar dentro de este sprint",
         "primary_button": {
           "text": "Crear nuevo elemento de trabajo"
         },
@@ -123,16 +123,16 @@
         }
       },
       "completed_no_issues": {
-        "title": "No hay elementos de trabajo en el ciclo",
-        "description": "No hay elementos de trabajo en el ciclo. Los elementos de trabajo están transferidos u ocultos. Para ver elementos de trabajo ocultos si los hay, actualiza tus propiedades de visualización según corresponda."
+        "title": "No hay elementos de trabajo en el sprint",
+        "description": "No hay elementos de trabajo en el sprint. Los elementos de trabajo están transferidos u ocultos. Para ver elementos de trabajo ocultos si los hay, actualiza tus propiedades de visualización según corresponda."
       },
       "active": {
-        "title": "No hay ciclo activo",
-        "description": "Un ciclo activo incluye cualquier período que abarque la fecha de hoy dentro de su rango. Encuentra el progreso y los detalles del ciclo activo aquí."
+        "title": "No hay sprint activo",
+        "description": "Un sprint activo incluye cualquier período que abarque la fecha de hoy dentro de su rango. Encuentra el progreso y los detalles del sprint activo aquí."
       },
       "archived": {
-        "title": "Aún no hay ciclos archivados",
-        "description": "Para mantener ordenado tu proyecto, archiva los ciclos completados. Encuéntralos aquí una vez archivados."
+        "title": "Aún no hay sprints archivados",
+        "description": "Para mantener ordenado tu proyecto, archiva los sprints completados. Encuéntralos aquí una vez archivados."
       }
     }
   },
@@ -195,8 +195,8 @@
         "primary_button": {
           "text": "Crea tu primer elemento de trabajo",
           "comic": {
-            "title": "Los elementos de trabajo son bloques de construcción en Plane.",
-            "description": "Rediseñar la interfaz de Plane, Cambiar la marca de la empresa o Lanzar el nuevo sistema de inyección de combustible son ejemplos de elementos de trabajo que probablemente tienen sub-elementos de trabajo."
+            "title": "Los elementos de trabajo son bloques de construcción en IPA Projects.",
+            "description": "Rediseñar la interfaz de IPA Projects, Cambiar la marca de la empresa o Lanzar el nuevo sistema de inyección de combustible son ejemplos de elementos de trabajo que probablemente tienen sub-elementos de trabajo."
           }
         }
       },
@@ -271,8 +271,8 @@
   "project_page": {
     "empty_state": {
       "general": {
-        "title": "Escribe una nota, un documento o una base de conocimiento completa. Obtén ayuda de Galileo, el asistente de IA de Plane, para comenzar",
-        "description": "Las páginas son espacios para pensamientos en Plane. Toma notas de reuniones, fórmalas fácilmente, integra elementos de trabajo, organízalas usando una biblioteca de componentes y mantenlas todas en el contexto de tu proyecto. Para hacer cualquier documento rápidamente, invoca a Galileo, la IA de Plane, con un atajo o haciendo clic en un botón.",
+        "title": "Escribe una nota, un documento o una base de conocimiento completa. Obtén ayuda de Galileo, el asistente de IA de IPA Projects, para comenzar",
+        "description": "Las páginas son espacios para pensamientos en IPA Projects. Toma notas de reuniones, fórmalas fácilmente, integra elementos de trabajo, organízalas usando una biblioteca de componentes y mantenlas todas en el contexto de tu proyecto. Para hacer cualquier documento rápidamente, invoca a Galileo, la IA de IPA Projects, con un atajo o haciendo clic en un botón.",
         "primary_button": {
           "text": "Crea tu primera página"
         }
@@ -307,8 +307,8 @@
         }
       },
       "cycle": {
-        "title": "Los Ciclos no están habilitados para este proyecto.",
-        "description": "Divide el trabajo en fragmentos limitados por tiempo, trabaja hacia atrás desde la fecha límite de tu proyecto para establecer fechas y haz un progreso tangible como equipo. Habilita la función de ciclos para tu proyecto para comenzar a usarlos.",
+        "title": "Los Sprints no están habilitados para este proyecto.",
+        "description": "Divide el trabajo en fragmentos limitados por tiempo, trabaja hacia atrás desde la fecha límite de tu proyecto para establecer fechas y haz un progreso tangible como equipo. Habilita la función de sprints para tu proyecto para comenzar a usarlos.",
         "primary_button": {
           "text": "Gestionar funciones"
         }

@@ -15,7 +15,7 @@
       "properties": {
         "title": "Propiedades personalizadas del elemento de trabajo",
         "description": "Crea y personaliza propiedades.",
-        "tooltip": "Cada tipo de elemento de trabajo viene con un conjunto predeterminado de propiedades como Título, Descripción, Asignado, Estado, Prioridad, Fecha de inicio, Fecha de vencimiento, Module, Cycle, etc. También puedes personalizar y agregar tus propias propiedades para adaptarlo a las necesidades de tu equipo.",
+        "tooltip": "Cada tipo de elemento de trabajo viene con un conjunto predeterminado de propiedades como Título, Descripción, Asignado, Estado, Prioridad, Fecha de inicio, Fecha de vencimiento, Module, Sprint, etc. También puedes personalizar y agregar tus propias propiedades para adaptarlo a las necesidades de tu equipo.",
         "add_button": "Agregar nueva propiedad",
         "project": {
           "add_button": {
@@ -367,7 +367,7 @@
         },
         "confirmation": {
           "title": "Una vez habilitados, los tipos de elementos de trabajo no se pueden deshabilitar.",
-          "description": "El elemento de trabajo de Plane se convertirá en el tipo de elemento de trabajo predeterminado para este proyecto y aparecerá con su icono y fondo en este proyecto.",
+          "description": "El elemento de trabajo de IPA Projects se convertirá en el tipo de elemento de trabajo predeterminado para este proyecto y aparecerá con su icono y fondo en este proyecto.",
           "button": {
             "default": "Habilitar",
             "loading": "Configurando"

@@ -14,7 +14,7 @@
     },
     "not_found": {
       "title": "¡Ups! Algo parece estar mal",
-      "description": "No podemos obtener tu cuenta de Plane actualmente. Esto podría ser un error de red.",
+      "description": "No podemos obtener tu cuenta de IPA Projects actualmente. Esto podría ser un error de red.",
       "cta_primary": "Intentar recargar"
     },
     "server_error": {
@@ -41,13 +41,13 @@
       "cta_primary": "Crea tu primer elemento de trabajo"
     },
     "cycles": {
-      "title": "Agrupa y delimita tu trabajo en Ciclos.",
+      "title": "Agrupa y delimita tu trabajo en Sprints.",
       "description": "Divide el trabajo en bloques con tiempo definido, trabaja hacia atrás desde la fecha límite de tu proyecto para establecer fechas y haz un progreso tangible como equipo.",
-      "cta_primary": "Establece tu primer ciclo"
+      "cta_primary": "Establece tu primer sprint"
     },
     "cycle_work_items": {
-      "title": "No hay elementos de trabajo para mostrar en este ciclo",
-      "description": "Crea elementos de trabajo para comenzar a monitorear el progreso de tu equipo en este ciclo y alcanzar tus objetivos a tiempo.",
+      "title": "No hay elementos de trabajo para mostrar en este sprint",
+      "description": "Crea elementos de trabajo para comenzar a monitorear el progreso de tu equipo en este sprint y alcanzar tus objetivos a tiempo.",
       "cta_primary": "Crear elemento de trabajo",
       "cta_secondary": "Agregar elemento de trabajo existente"
     },
@@ -117,8 +117,8 @@
       "cta_primary": "Configurar automatización"
     },
     "archive_cycles": {
-      "title": "Aún no hay ciclos archivados",
-      "description": "Para ordenar tu proyecto, archiva los ciclos completados. Encuéntralos aquí una vez archivados."
+      "title": "Aún no hay sprints archivados",
+      "description": "Para ordenar tu proyecto, archiva los sprints completados. Encuéntralos aquí una vez archivados."
     },
     "archive_modules": {
       "title": "Aún no hay Módulos archivados",
@@ -160,7 +160,7 @@
       "title": "Crea proyectos con elementos de trabajo y responsables para comenzar a rastrear el rendimiento, progreso e impacto del equipo aquí."
     },
     "analytics_no_cycle": {
-      "title": "Crea ciclos para organizar el trabajo en fases con límite de tiempo y rastrear el progreso en los sprints."
+      "title": "Crea sprints para organizar el trabajo en fases con límite de tiempo y rastrear el progreso en los sprints."
     },
     "analytics_no_module": {
       "title": "Crea módulos para organizar tu trabajo y rastrear el progreso en diferentes etapas."
@@ -178,8 +178,8 @@
       "cta_secondary": "Documentación"
     },
     "active_cycles": {
-      "title": "No hay ciclos activos",
-      "description": "No tienes ningún ciclo en curso en este momento. Los ciclos activos aparecen aquí cuando incluyen la fecha de hoy."
+      "title": "No hay sprints activos",
+      "description": "No tienes ningún sprint en curso en este momento. Los sprints activos aparecen aquí cuando incluyen la fecha de hoy."
     },
     "dashboard": {
       "title": "Visualiza tu progreso con paneles de control",
@@ -188,7 +188,7 @@
     },
     "wiki": {
       "title": "Escribe una nota, un documento o una base de conocimientos completa.",
-      "description": "Las páginas son un espacio para capturar ideas en Plane. Toma notas de reuniones, dales formato fácilmente, incrusta elementos de trabajo, organízalas usando una biblioteca de componentes y mantenlas todas en el contexto de tu proyecto.",
+      "description": "Las páginas son un espacio para capturar ideas en IPA Projects. Toma notas de reuniones, dales formato fácilmente, incrusta elementos de trabajo, organízalas usando una biblioteca de componentes y mantenlas todas en el contexto de tu proyecto.",
       "cta_primary": "Crea tu página"
     },
     "project_overview_state_sidebar": {

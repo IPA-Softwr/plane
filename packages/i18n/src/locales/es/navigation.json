@@ -18,17 +18,17 @@
     "views": "Vistas",
     "analytics": "Análisis",
     "work_items": "Elementos de trabajo",
-    "cycles": "Ciclos",
+    "cycles": "Sprints",
     "modules": "Módulos",
     "intake": "Entrada",
     "drafts": "Borradores",
     "favorites": "Favoritos",
     "pro": "Pro",
     "upgrade": "Mejorar",
-    "pi_chat": "Plane AI",
+    "pi_chat": "IPA Projects AI",
     "epics": "Epics",
     "upgrade_plan": "Actualizar plan",
-    "plane_pro": "Plane Pro",
+    "plane_pro": "IPA Projects Pro",
     "business": "Business"
   }
 }

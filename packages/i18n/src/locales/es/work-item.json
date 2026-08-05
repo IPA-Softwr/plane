@@ -11,9 +11,9 @@
       "press_enter": "Presiona 'Enter' para agregar otro elemento de trabajo",
       "label": "Agregar elemento de trabajo",
       "cycle": {
-        "failed": "No se pudo agregar el elemento de trabajo al ciclo. Por favor, inténtalo de nuevo.",
-        "success": "{count, plural, one {Elemento de trabajo agregado} other {Elementos de trabajo agregados}} al ciclo correctamente.",
-        "loading": "Agregando {count, plural, one {elemento de trabajo} other {elementos de trabajo}} al ciclo"
+        "failed": "No se pudo agregar el elemento de trabajo al sprint. Por favor, inténtalo de nuevo.",
+        "success": "{count, plural, one {Elemento de trabajo agregado} other {Elementos de trabajo agregados}} al sprint correctamente.",
+        "loading": "Agregando {count, plural, one {elemento de trabajo} other {elementos de trabajo}} al sprint"
       },
       "assignee": "Agregar asignados",
       "start_date": "Agregar fecha de inicio",
@@ -28,9 +28,9 @@
     "remove": {
       "label": "Eliminar elemento de trabajo",
       "cycle": {
-        "loading": "Eliminando elemento de trabajo del ciclo",
-        "success": "Elemento de trabajo eliminado del ciclo correctamente.",
-        "failed": "No se pudo eliminar el elemento de trabajo del ciclo. Por favor, inténtalo de nuevo."
+        "loading": "Eliminando elemento de trabajo del sprint",
+        "success": "Elemento de trabajo eliminado del sprint correctamente.",
+        "failed": "No se pudo eliminar el elemento de trabajo del sprint. Por favor, inténtalo de nuevo."
       },
       "module": {
         "loading": "Eliminando elemento de trabajo del módulo",
