@@ -42,6 +42,7 @@ from plane.db.models import (
 from plane.db.models.intake import IntakeIssueStatus
 from plane.utils.host import base_host
 from plane.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plane.utils.permissions.workspace import can_create_projects, can_delete_projects, require_workspace_permission
 
 
 class ProjectViewSet(BaseViewSet):
@@ -255,6 +256,7 @@ class ProjectViewSet(BaseViewSet):
         return Response(serializer.data, status=status.HTTP_200_OK)
 
     @allow_permission([ROLE.ADMIN, ROLE.MEMBER], level="WORKSPACE")
+    @require_workspace_permission(can_create_projects)
     def create(self, request, slug):
         workspace = Workspace.objects.get(slug=slug)
 
@@ -380,6 +382,12 @@ class ProjectViewSet(BaseViewSet):
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
     def destroy(self, request, slug, pk):
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_delete_projects(request.user, workspace):
+            return Response(
+                {"detail": "You do not have permission to perform this action."},
+                status=status.HTTP_403_FORBIDDEN,
+            )
         if (
             WorkspaceMember.objects.filter(
                 member=request.user,

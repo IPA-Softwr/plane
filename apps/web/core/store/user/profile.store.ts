@@ -64,7 +64,7 @@ export class ProfileStore implements IUserProfileStore {
     has_marketing_email_consent: false,
     created_at: "",
     updated_at: "",
-    language: "",
+    language: "es",
     start_of_the_week: EStartOfTheWeek.SUNDAY,
   };
 

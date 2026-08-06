@@ -9,6 +9,7 @@ import { observer } from "mobx-react";
 import { CreateProjectModal } from "@/components/project/create-project-modal";
 // hooks
 import { useCommandPalette } from "@/hooks/store/use-command-palette";
+import { useWorkspacePermissions } from "@/hooks/store/user";
 
 export type TWorkspaceLevelModalsProps = {
   workspaceSlug: string;
@@ -18,14 +19,17 @@ export const WorkspaceLevelModals = observer(function WorkspaceLevelModals(props
   const { workspaceSlug } = props;
   // store hooks
   const { isCreateProjectModalOpen, toggleCreateProjectModal } = useCommandPalette();
+  const { canCreateProjects } = useWorkspacePermissions();
 
   return (
     <>
-      <CreateProjectModal
-        isOpen={isCreateProjectModalOpen}
-        onClose={() => toggleCreateProjectModal(false)}
-        workspaceSlug={workspaceSlug.toString()}
-      />
+      {canCreateProjects && (
+        <CreateProjectModal
+          isOpen={isCreateProjectModalOpen}
+          onClose={() => toggleCreateProjectModal(false)}
+          workspaceSlug={workspaceSlug.toString()}
+        />
+      )}
     </>
   );
 });

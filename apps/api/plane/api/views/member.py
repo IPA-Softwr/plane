@@ -21,6 +21,7 @@ from plane.api.serializers import (
 )
 from plane.db.models import User, Workspace, WorkspaceMember, Project, ProjectMember
 from plane.utils.permissions import ProjectMemberPermission, WorkSpaceAdminPermission, ProjectAdminPermission
+from plane.utils.permissions.workspace import can_manage_members
 from plane.utils.openapi import (
     WORKSPACE_SLUG_PARAMETER,
     PROJECT_ID_PARAMETER,
@@ -158,6 +159,9 @@ class ProjectMemberListCreateAPIEndpoint(BaseAPIView):
         request=OpenApiRequest(request=ProjectMemberSerializer),
     )
     def post(self, request, slug, project_id):
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         serializer = ProjectMemberSerializer(data=request.data, context={"slug": slug})
         serializer.is_valid(raise_exception=True)
         serializer.save(project_id=project_id)
@@ -209,6 +213,9 @@ class ProjectMemberDetailAPIEndpoint(ProjectMemberListCreateAPIEndpoint):
         request=OpenApiRequest(request=ProjectMemberSerializer),
     )
     def patch(self, request, slug, project_id, pk):
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         project_member = ProjectMember.objects.get(project_id=project_id, workspace__slug=slug, pk=pk)
         serializer = ProjectMemberSerializer(project_member, data=request.data, partial=True, context={"slug": slug})
         serializer.is_valid(raise_exception=True)
@@ -224,6 +231,9 @@ class ProjectMemberDetailAPIEndpoint(ProjectMemberListCreateAPIEndpoint):
         responses={204: OpenApiResponse(description="Project member deleted")},
     )
     def delete(self, request, slug, project_id, pk):
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         project_member = ProjectMember.objects.get(project_id=project_id, workspace__slug=slug, pk=pk)
         project_member.is_active = False
         project_member.save()
