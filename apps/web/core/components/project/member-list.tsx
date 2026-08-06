@@ -15,8 +15,7 @@ import { SearchIcon } from "@plane/propel/icons";
 import { MembersSettingsLoader } from "@/components/ui/loader/settings/members";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
-import { useUserPermissions } from "@/hooks/store/user";
-import { useWorkspacePermissions } from "@/hooks/store/user";
+import { useUserPermissions, useWorkspacePermissions } from "@/hooks/store/user";
 // local imports
 import { MemberListFiltersDropdown } from "./dropdowns/filters/member-list";
 import { ProjectMemberListItem } from "./member-list-item";
