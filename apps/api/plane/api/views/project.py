@@ -43,6 +43,7 @@ from plane.utils.exception_logger import log_exception
 from .base import BaseAPIView
 from plane.utils.host import base_host
 from plane.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plane.utils.permissions.workspace import can_create_projects, can_delete_projects, require_workspace_permission
 from plane.api.serializers import (
     ProjectSerializer,
     ProjectLiteSerializer,
@@ -227,6 +228,9 @@ class ProjectListCreateAPIEndpoint(BaseAPIView):
         Create a new project in the workspace with default states and member assignments.
         Automatically adds the creator as admin and sets up default workflow states.
         """
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_create_projects(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         try:
             workspace = Workspace.objects.get(slug=slug)
 
@@ -626,6 +630,9 @@ class ProjectDetailAPIEndpoint(BaseAPIView):
         Permanently remove a project and all its associated data from the workspace.
         Only admins can delete projects and the action cannot be undone.
         """
+        workspace = Workspace.objects.filter(slug=slug).first()
+        if workspace is None or not can_delete_projects(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         project = Project.objects.get(pk=pk, workspace__slug=slug)
         # Delete the user favorite cycle
         UserFavorite.objects.filter(entity_type="project", entity_identifier=pk, project_id=pk).delete()

@@ -16,6 +16,7 @@ import { MembersSettingsLoader } from "@/components/ui/loader/settings/members";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useUserPermissions } from "@/hooks/store/user";
+import { useWorkspacePermissions } from "@/hooks/store/user";
 // local imports
 import { MemberListFiltersDropdown } from "./dropdowns/filters/member-list";
 import { ProjectMemberListItem } from "./member-list-item";
@@ -35,6 +36,7 @@ export const ProjectMemberList = observer(function ProjectMemberList(props: TPro
     project: { projectMemberIds, getFilteredProjectMemberDetails, filters },
   } = useMember();
   const { allowPermissions } = useUserPermissions();
+  const { canManageMembers } = useWorkspacePermissions();
 
   const { t } = useTranslation();
 
@@ -53,7 +55,7 @@ export const ProjectMemberList = observer(function ProjectMemberList(props: TPro
     projectId ? getFilteredProjectMemberDetails(memberId, projectId.toString()) : null
   );
 
-  const isAdmin = allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.PROJECT);
+  const isAdmin = canManageMembers && allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.PROJECT);
 
   // Handler for role filter updates
   const handleRoleFilterUpdate = (role: string) => {

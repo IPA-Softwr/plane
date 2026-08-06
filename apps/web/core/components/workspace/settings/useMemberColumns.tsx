@@ -14,6 +14,7 @@ import type { RowData } from "@/components/workspace/settings/member-columns";
 import { AccountTypeColumn, NameColumn } from "@/components/workspace/settings/member-columns";
 import { useMember } from "@/hooks/store/use-member";
 import { useUser, useUserPermissions } from "@/hooks/store/user";
+import { useWorkspacePermissions } from "@/hooks/store/user";
 import type { IMemberFilters } from "@/store/member/utils";
 
 export const useMemberColumns = () => {
@@ -24,6 +25,7 @@ export const useMemberColumns = () => {
 
   const { data: currentUser } = useUser();
   const { allowPermissions } = useUserPermissions();
+  const { canManageMembers } = useWorkspacePermissions();
   const {
     workspace: {
       filtersStore: { filters, updateFilters },
@@ -32,7 +34,7 @@ export const useMemberColumns = () => {
   const { t } = useTranslation();
 
   // derived values
-  const isAdmin = allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.WORKSPACE);
+  const isAdmin = canManageMembers && allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.WORKSPACE);
 
   // oxlint-disable-next-line unicorn/consistent-function-scoping
   const isSuspended = (rowData: RowData) => rowData.is_active === false;

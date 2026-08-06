@@ -18,6 +18,7 @@ from plane.api.views.base import BaseViewSet
 from plane.db.models import WorkspaceMemberInvite, Workspace
 from plane.api.serializers import WorkspaceInviteSerializer
 from plane.utils.permissions import WorkspaceOwnerPermission
+from plane.utils.permissions.workspace import can_manage_members
 from plane.utils.openapi.parameters import WORKSPACE_SLUG_PARAMETER
 
 
@@ -88,6 +89,8 @@ class WorkspaceInvitationsViewset(BaseViewSet):
     )
     def create(self, request, slug):
         workspace = Workspace.objects.get(slug=slug)
+        if not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         serializer = WorkspaceInviteSerializer(data=request.data, context={"slug": slug})
         serializer.is_valid(raise_exception=True)
         serializer.save(workspace=workspace, created_by=request.user)
@@ -110,6 +113,9 @@ class WorkspaceInvitationsViewset(BaseViewSet):
         ],
     )
     def partial_update(self, request, slug, pk):
+        workspace = Workspace.objects.get(slug=slug)
+        if not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         workspace_member_invite = self.get_object()
         if request.data.get("email"):
             return Response(
@@ -139,6 +145,9 @@ class WorkspaceInvitationsViewset(BaseViewSet):
         ],
     )
     def destroy(self, request, slug, pk):
+        workspace = Workspace.objects.get(slug=slug)
+        if not can_manage_members(request.user, workspace):
+            return Response({"detail": "You do not have permission to perform this action."}, status=403)
         workspace_member_invite = self.get_object()
         if workspace_member_invite.accepted:
             return Response(

@@ -20,6 +20,7 @@ import { ConfirmWorkspaceMemberRemove } from "@/components/workspace/confirm-wor
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useUserPermissions } from "@/hooks/store/user";
+import { useWorkspacePermissions } from "@/hooks/store/user";
 
 type Props = {
   invitationId: string;
@@ -35,6 +36,7 @@ export const WorkspaceInvitationsListItem = observer(function WorkspaceInvitatio
   const { t } = useTranslation();
   // store hooks
   const { allowPermissions, workspaceInfoBySlug } = useUserPermissions();
+  const { canManageMembers } = useWorkspacePermissions();
   const {
     workspace: { updateMemberInvitation, deleteMemberInvitation, getWorkspaceInvitationDetails },
   } = useMember();
@@ -43,12 +45,12 @@ export const WorkspaceInvitationsListItem = observer(function WorkspaceInvitatio
   const currentWorkspaceMemberInfo = workspaceInfoBySlug(workspaceSlug.toString());
   const currentWorkspaceRole = currentWorkspaceMemberInfo?.role;
   // is the current logged in user admin
-  const isAdmin = allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.WORKSPACE);
+  const isAdmin = canManageMembers && allowPermissions([EUserPermissions.ADMIN], EUserPermissionsLevel.WORKSPACE);
   // role change access-
   // 1. user cannot change their own role
   // 2. only admin or member can change role
   // 3. user cannot change role of higher role
-  const hasRoleChangeAccess = allowPermissions(
+  const hasRoleChangeAccess = canManageMembers && allowPermissions(
     [EUserPermissions.ADMIN, EUserPermissions.MEMBER],
     EUserPermissionsLevel.WORKSPACE
   );

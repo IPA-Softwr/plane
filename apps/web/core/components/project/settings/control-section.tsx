@@ -15,6 +15,7 @@ import { Button } from "@plane/propel/button";
 import { SettingsBoxedControlItem } from "@/components/settings/boxed-control-item";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
+import { useWorkspacePermissions } from "@/hooks/store/user";
 // local imports
 import { ArchiveRestoreProjectModal } from "../archive-restore-modal";
 import { DeleteProjectModal } from "../delete-project-modal";
@@ -34,6 +35,7 @@ export const GeneralProjectSettingsControlSection = observer(function GeneralPro
   const { workspaceSlug } = useParams();
   // store hooks
   const { currentProjectDetails } = useProject();
+  const { canDeleteProjects } = useWorkspacePermissions();
   // translation
   const { t } = useTranslation();
 
@@ -50,11 +52,13 @@ export const GeneralProjectSettingsControlSection = observer(function GeneralPro
           archive
         />
       )}
-      <DeleteProjectModal
-        project={currentProjectDetails}
-        isOpen={Boolean(selectProject)}
-        onClose={() => setSelectedProject(null)}
-      />
+      {canDeleteProjects && (
+        <DeleteProjectModal
+          project={currentProjectDetails}
+          isOpen={Boolean(selectProject)}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
       <div className="rounded-lg border border-subtle bg-layer-2">
         {/* Project Selector */}
         <SettingsBoxedControlItem
@@ -68,20 +72,22 @@ export const GeneralProjectSettingsControlSection = observer(function GeneralPro
           }
         />
         {/* Format Selector */}
-        <SettingsBoxedControlItem
-          className="rounded-t-none border-0"
-          title={t("delete")}
-          description="When deleting a project, all of the data and resources within that project will be permanently removed and cannot be recovered."
-          control={
-            <Button
-              variant="error-outline"
-              onClick={() => setSelectedProject(currentProjectDetails.id ?? null)}
-              data-ph-element={PROJECT_TRACKER_ELEMENTS.DELETE_PROJECT_BUTTON}
-            >
-              {t("delete")}
-            </Button>
-          }
-        />
+        {canDeleteProjects && (
+          <SettingsBoxedControlItem
+            className="rounded-t-none border-0"
+            title={t("delete")}
+            description="When deleting a project, all of the data and resources within that project will be permanently removed and cannot be recovered."
+            control={
+              <Button
+                variant="error-outline"
+                onClick={() => setSelectedProject(currentProjectDetails.id ?? null)}
+                data-ph-element={PROJECT_TRACKER_ELEMENTS.DELETE_PROJECT_BUTTON}
+              >
+                {t("delete")}
+              </Button>
+            }
+          />
+        )}
       </div>
     </div>
   );

@@ -2,6 +2,10 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
+# User defaults
+DEFAULT_USER_LANGUAGE = "es"
+DEFAULT_USER_TIMEZONE = "America/Mexico_City"
+
 RESTRICTED_WORKSPACE_SLUGS = [
     "404",
     "accounts",
